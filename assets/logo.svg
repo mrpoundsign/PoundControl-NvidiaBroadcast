@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="8" y="8" width="240" height="240" rx="48" ry="48" fill="#0A0A0C" stroke="#76B900" stroke-width="10"/>
+  <!-- Mic capsule -->
+  <rect x="92" y="48" width="52" height="86" rx="26" ry="26" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+  <path d="M68 106 V116 C68 144 90 166 118 166 C146 166 168 144 168 116 V106" fill="none" stroke="#76B900" stroke-width="12" stroke-linecap="round"/>
+  <line x1="118" y1="166" x2="118" y2="202" stroke="#76B900" stroke-width="12" stroke-linecap="round"/>
+  <line x1="88" y1="202" x2="148" y2="202" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <!-- Broadcast signal arcs -->
+  <path d="M180 76 C194 92 194 124 180 140" fill="none" stroke="#76B900" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 58 C222 84 222 132 200 158" fill="none" stroke="#76B900" stroke-width="10" stroke-linecap="round"/>
+  <!-- PoundControl Electric Sky Blue deck accent dots -->
+  <circle cx="196" cy="196" r="10" fill="#38BDF8"/>
+  <circle cx="168" cy="196" r="10" fill="#38BDF8"/>
+  <circle cx="196" cy="168" r="10" fill="#38BDF8"/>
+</svg>
